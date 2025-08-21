@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RPG Self-Growth – Progress</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <meta name="color-scheme" content="dark">
+  </head>
+  <body>
+    <div class="container">
+      <div class="grid cols-2">
+        <div class="card">
+          <h2>Tạo nhiệm vụ</h2>
+          <form id="questForm">
+            <input class="input" name="name" placeholder="Tên nhiệm vụ" required>
+            <textarea class="input" name="desc" placeholder="Mô tả (tuỳ chọn)"></textarea>
+            <div class="row">
+              <div>
+                <label>Loại nhiệm vụ</label>
+                <select class="input" id="questType" name="type" required>
+                  <option value="stat">Cho Chỉ số</option>
+                  <option value="skill">Cho Kỹ năng</option>
+                </select>
+              </div>
+            </div>
+            <div id="statFields" class="card" style="margin-top:10px;">
+              <h3>Điểm cộng Chỉ số</h3>
+              <div class="row">
+                <input id="delta_health" class="input" type="number" placeholder="+ Sức khỏe">
+                <input id="delta_intelligence" class="input" type="number" placeholder="+ Trí tuệ">
+              </div>
+              <div class="row" style="margin-top:8px;">
+                <input id="delta_wisdom" class="input" type="number" placeholder="+ Trí khôn">
+                <input id="delta_spirit" class="input" type="number" placeholder="+ Tinh thần">
+              </div>
+              <small class="hint">Để trống nếu không cộng.</small>
+            </div>
+            <div id="skillFields" class="card hidden" style="margin-top:10px;">
+              <h3>Điểm cộng Kỹ năng</h3>
+              <div id="skillDeltaWrap"></div>
+              <small class="hint">Chỉ nhập số vào kỹ năng bạn muốn cộng.</small>
+            </div>
+            <div style="margin-top:12px;">
+              <button type="submit">Tạo nhiệm vụ</button>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Danh sách nhiệm vụ</h2>
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Nhiệm vụ</th><th>Loại</th><th>Giá trị</th><th>Trạng thái</th><th>Thao tác</th>
+              </tr>
+            </thead>
+            <tbody id="questBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="assets/storage.js"></script>
+    <script src="assets/app.js"></script>
+    <script src="assets/progress.js"></script>
+  </body>
+</html>

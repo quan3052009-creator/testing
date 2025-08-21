@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RPG Self-Growth – Skills</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <meta name="color-scheme" content="dark">
+  </head>
+  <body>
+    <div class="container">
+      <div class="card" style="display:flex; align-items:center; justify-content:space-between;">
+        <div>
+          <h2>Kỹ năng</h2>
+          <p class="subtle">Theo dõi mức độ thành thục từng kỹ năng.</p>
+        </div>
+        <button id="manageBtn" class="ghost">Quản lý kỹ năng</button>
+      </div>
+
+      <div id="skillList" class="grid cols-2"></div>
+
+      <!-- Manage Modal -->
+      <div id="manageModalBackdrop" class="modal-backdrop">
+        <div class="modal">
+          <div style="display:flex; align-items:center; justify-content:space-between;">
+            <h3>Quản lý kỹ năng</h3>
+            <button id="closeManage" class="ghost">Đóng</button>
+          </div>
+          <div class="hr"></div>
+          <form id="addSkillForm" class="row" style="margin-bottom:14px;">
+            <input class="input" name="name" placeholder="Tên kỹ năng mới">
+            <button type="submit">Thêm</button>
+          </form>
+          <table class="table">
+            <thead><tr><th>Tên</th><th>Thành thục</th><th>Thao tác</th></tr></thead>
+            <tbody id="skillTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <script src="assets/storage.js"></script>
+    <script src="assets/app.js"></script>
+    <script src="assets/skills.js"></script>
+  </body>
+</html>

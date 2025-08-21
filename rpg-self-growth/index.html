@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RPG Self-Growth – Đăng nhập</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <meta name="color-scheme" content="dark">
+  </head>
+  <body>
+    <div class="container" style="max-width:780px">
+      <div class="card" style="margin-top:40px;">
+        <h2>Chào mừng đến với <span class="badge">RPG Self-Growth</span></h2>
+        <p class="subtle">Website theo dõi & hỗ trợ phát triển bản thân theo phong cách bảng chỉ số trong game nhập vai.</p>
+        <div class="hr"></div>
+        <div class="grid cols-2">
+          <form id="loginForm" class="card" style="background:rgba(255,255,255,.02)">
+            <h3>Đăng nhập</h3>
+            <input class="input" name="username" placeholder="Tên tài khoản" required>
+            <input class="input" name="password" placeholder="Mật khẩu" type="password" required>
+            <button type="submit">Vào hệ thống</button>
+            <small class="hint">Dữ liệu lưu trên trình duyệt bằng LocalStorage.</small>
+          </form>
+          <form id="registerForm" class="card">
+            <h3>Đăng ký</h3>
+            <input class="input" name="username" placeholder="Tên tài khoản mới" required>
+            <input class="input" name="password" placeholder="Mật khẩu" type="password" required>
+            <button type="submit">Tạo tài khoản</button>
+            <small class="hint">Không có backend. Đừng dùng mật khẩu quan trọng.</small>
+          </form>
+        </div>
+      </div>
+      <footer>© 2025 RPG Self-Growth • LocalStorage Edition</footer>
+    </div>
+    <script src="assets/storage.js"></script>
+    <script src="assets/app.js"></script>
+    <script src="assets/auth.js"></script>
+  </body>
+</html>
